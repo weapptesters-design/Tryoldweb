@@ -1764,7 +1764,7 @@ window.ORDERS = {
   status: 'active'
 },
 
-'BX026Q-51KA-XYZ': {
+'BX026Q-44KA-XYZ': {
   appName: 'Water Sort Master',
   startDate: '2026-11-28',
   totalDays: 14,
@@ -1802,6 +1802,41 @@ window.ORDERS = {
 'BX026Q-33KC-XYZ': {
   appName: 'AMORVIA',
   startDate: '2026-11-28',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-34KC-XYZ': {
+  appName: 'Pizzeria Simrahi',
+  startDate: '2026-11-28',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-35KC-XYZ': {
+  appName: 'Movexa Studio',
+  startDate: '2026-11-28',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-36KC-XYZ': {
+  appName: 'Quiz Wala',
+  startDate: '2026-11-28',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-37KA-XYZ': {
+  appName: '',
+  startDate: '2026-11-29',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-38KA-XYZ': {
+  appName: '',
+  startDate: '2026-11-29',
   totalDays: 14,
   status: 'active'
 },
