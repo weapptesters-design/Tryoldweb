@@ -1715,13 +1715,6 @@ window.ORDERS = {
   status: 'active'
 },
 
-'BX026Q-44KA-XYZ': {
-  appName: 'INAT HABIT',
-  startDate: '2026-11-26',
-  totalDays: 14,
-  status: 'active'
-},
-
 'BX026Q-45KA-XYZ': {
   appName: 'Mahlzeit Go',
   startDate: '2026-11-26',
@@ -1827,16 +1820,44 @@ window.ORDERS = {
   status: 'active'
 },
 
-'BX026Q-37KA-XYZ': {
-  appName: '',
+'BX026Q-37KC-XYZ': {
+  appName: 'Bookria',
   startDate: '2026-11-29',
   totalDays: 14,
   status: 'active'
 },
 
-'BX026Q-38KA-XYZ': {
-  appName: '',
+'BX026Q-38KC-XYZ': {
+  appName: 'UAV Wingman',
   startDate: '2026-11-29',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-39KC-XYZ': {
+  appName: 'Bero',
+  startDate: '2026-11-29',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-40KC-XYZ': {
+  appName: 'SilentIQ',
+  startDate: '2026-11-29',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-01LA-XYZ': {
+  appName: 'Night Riders Assistant',
+  startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-01LB-XYZ': {
+  appName: 'Hayran Yapay Zeka Sosyal Ag',
+  startDate: '2026-12-30',
   totalDays: 14,
   status: 'active'
 },
