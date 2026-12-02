@@ -1835,8 +1835,8 @@ window.ORDERS = {
 },
 
 'BX026Q-39KC-XYZ': {
-  appName: 'Bero',
-  startDate: '2026-11-29',
+  appName: 'Convees',
+  startDate: '2026-11-01',
   totalDays: 14,
   status: 'active'
 },
@@ -1858,6 +1858,69 @@ window.ORDERS = {
 'BX026Q-01LB-XYZ': {
   appName: 'Hayran Yapay Zeka Sosyal Ag',
   startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-02LA-XYZ': {
+  appName: 'Online Product Finders B2B',
+  startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-03LA-XYZ': {
+  appName: 'Math Challenge',
+  startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-04LA-XYZ': {
+  appName: 'SVPS LEAD PROGRAM',
+  startDate: '2026-12-01',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-01LC-XYZ': {
+  appName: 'Smart Card SA',
+  startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-02LC-XYZ': {
+  appName: 'Dilmia',
+  startDate: '2026-12-30',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-03LC-XYZ': {
+  appName: 'SXPlaywr Pro',
+  startDate: '2026-12-01',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-05LA-XYZ': {
+  appName: 'Vaidyog Recruiter',
+  startDate: '2026-12-01',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-02LB-XYZ': {
+  appName: 'AI Plant Doctor Garden Care',
+  startDate: '2026-12-01',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-06LA-XYZ': {
+  appName: 'ThumbGlide',
+  startDate: '2026-12-02',
   totalDays: 14,
   status: 'active'
 },
