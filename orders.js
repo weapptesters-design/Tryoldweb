@@ -1939,4 +1939,18 @@ window.ORDERS = {
   status: 'active'
 },
 
+'BX026Q-04LB-XYZ': {
+  appName: 'Zone Wars',
+  startDate: '2026-12-03',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-05LB-XYZ': {
+  appName: 'MyDay  Daily Tasks',
+  startDate: '2026-12-04',
+  totalDays: 14,
+  status: 'active'
+},
+
 };
