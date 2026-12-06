@@ -1953,4 +1953,11 @@ window.ORDERS = {
   status: 'active'
 },
 
+'BX026Q-02LC-XYZ': {
+  appName: 'Vanya Holiday',
+  startDate: '2026-12-04',
+  totalDays: 14,
+  status: 'active'
+},
+
 };
