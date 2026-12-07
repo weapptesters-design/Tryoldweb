@@ -1960,4 +1960,25 @@ window.ORDERS = {
   status: 'active'
 },
 
+'BX026Q-06LB-XYZ': {
+  appName: 'NBSS HR SERVICES',
+  startDate: '2026-12-05',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-08LA-XYZ': {
+  appName: 'Woodify',
+  startDate: '2026-12-06',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-05LC-XYZ': {
+  appName: 'Beast Hunt 3D',
+  startDate: '2026-12-05',
+  totalDays: 14,
+  status: 'active'
+},
+
 };
