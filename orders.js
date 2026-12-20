@@ -2422,4 +2422,11 @@ window.ORDERS = {
   status: 'active'
 },
 
+'BX026Q-35LA-XYZ': {
+  appName: 'Banana Rings',
+  startDate: '2026-12-19',
+  totalDays: 14,
+  status: 'active'
+},
+
 };
