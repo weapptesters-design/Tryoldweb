@@ -2443,9 +2443,9 @@ window.ORDERS = {
   status: 'active'
 },
 
-'25LB-XYZ-14': {
-  appName: '20',
-  startDate: 'BX026Q-2026-12',
+'BX026Q-25LB-XYZ': {
+  appName: 'Project Lyssa The Carnage',
+  startDate: '2026-12-20',
   totalDays: 14,
   status: 'active'
 },
@@ -2460,6 +2460,34 @@ window.ORDERS = {
 'BX026Q-28LB-XYZ': {
   appName: 'Billvik  GST Billing POS',
   startDate: '2026-12-20',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-38LA-XYZ': {
+  appName: 'EnteApp',
+  startDate: '2026-12-21',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-29LB-XYZ': {
+  appName: 'From a Single Drop Evolution',
+  startDate: '2026-12-21',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-30LB-XYZ': {
+  appName: 'UrbunRoots',
+  startDate: '2026-12-21',
+  totalDays: 14,
+  status: 'active'
+},
+
+'BX026Q-31LB-XYZ': {
+  appName: 'Fun2Face',
+  startDate: '2026-12-22',
   totalDays: 14,
   status: 'active'
 },
