@@ -42,6 +42,13 @@ window.ORDERS = {
   status: 'active'
 },
 
+'BX027Q-02AC-XYZ': {
+  appName: 'Spoken English In Hindi',
+  startDate: '2026-12-31',
+  totalDays: 14,
+  status: 'active'
+},
+
 'BX026Q-09LB-XYZ': {
   appName: 'LivraisonsPlus',
   startDate: '2026-12-11',
